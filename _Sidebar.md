@@ -10,5 +10,9 @@ Lecture Notes
 > W:  
 > F:  
 ---
+
 Discussion
+---
+
+Project
 ---
