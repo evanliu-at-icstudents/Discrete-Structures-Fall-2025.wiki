@@ -35,7 +35,7 @@
 
 **Truth Table**:
 | `p` | `¬p`|
-|:---:|:---:|
+|:-:|:-:|
 | T | F |
 | F | T |
 ---
@@ -50,7 +50,7 @@
 
 **Truth Table**:
 | `p` | `q`| `p ∧ q` |
-|:---:|:---:|:---:|
+|:-:|:-:|:-:|
 | F | F | F |
 | F | T | F |
 | T | F | F |
@@ -60,12 +60,13 @@
 ### **Disjunction**  
 **Definition**: Let `p` and `q` be propositions. The **disjunction** of `p` or `q`, denoted `p ∨ q`, is the statement:  
 > “`p` or `q`” — which is **false only if both `p` and `q` are false**.  
+
 > **Example**:  
 > - "Today is Monday **or** it is the first day of classes."
 
 **Truth Table**:
 | `p` | `q`| `p ∨ q` |
-|:---:|:---:|:---:|
+|:-:|:-:|:-:|
 | F | F | F |
 | F | T | T |
 | T | F | T |
