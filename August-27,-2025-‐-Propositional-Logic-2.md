@@ -37,7 +37,7 @@
 
 ---
 
-### Condition
+### Conditions
 The inverse of p -> q, is !p -> !q
 The converse of p -> q, is q -> p
 The contrapositive of p -> q, is !q -> !p
@@ -68,3 +68,23 @@ The contrapositive of p -> q, is !q -> !p
 | T | F | F |
 | F | T | F |
 | F | F | T |
+
+---
+
+### Precedence of logical operations
+|:---:|:---:|
+| 1 | ! |
+| 2 | and |
+| 3 | or |
+| 4 | conditional |
+
+(p*!q)+(!p->q), What values does this proposition take?
+**Truth Table**:
+| p | q | !q | p*!q (1) | !p | !p->q (2) | (1)+(2) |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| T| T | F | F | F | T | T |
+| T | F | T | T | F | T | T |
+| F | T | F | F | T | T | T |
+| F | F | T | F | T | F | F |
+
+---
