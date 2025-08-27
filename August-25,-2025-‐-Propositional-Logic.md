@@ -1,4 +1,4 @@
-# Monday, August 24, 2025  
+# Monday, August 25, 2025  
 ## Propositional Logic  
 ---
 
