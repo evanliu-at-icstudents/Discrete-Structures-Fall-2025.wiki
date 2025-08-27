@@ -2,8 +2,8 @@ Lecture Notes
 ---
 
 **Week 1**
-> M: [August 25, 2025 - Propositional Logic](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/wiki/August-25,-2025-%E2%80%90-Propositional-Logic)  
-> W:  [August 27, 2025 - Propositional Logic 2](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/wiki/August-27,-2025-%E2%80%90-Propositional-Logic-2)  
+> M: [August 25, 2025 - Prop. Logic](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/wiki/August-25,-2025-%E2%80%90-Propositional-Logic)  
+> W:  [August 27, 2025 - Prop. Logic 2](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/wiki/August-27,-2025-%E2%80%90-Propositional-Logic-2)  
 > F:  
 
 ---
