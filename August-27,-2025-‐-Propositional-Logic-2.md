@@ -19,11 +19,10 @@
 ---
 
 ### **If**
-**Definition**: Let p and q be propositios. The conditional statement p impies q, denoted p → q, is a satement of the form "if p, then q."
+**Definition**: Let p and q be propositios. The conditional statement p impies q, denoted p → q, is a statement of the form "if p, then q."
 > **Examples**: 
 > If it rain, then I take umbrella. (rain → umbrella)  
 > I stay home, if I am sick. (sick → home)  
-> I stay home, if and only if I am sick (sick ↔ home)  
 > If I am sick, then I stay home. (sick → home)  
 
 **Note**: If p is false then it doesn't matter what q is, the implication is true.
@@ -31,10 +30,10 @@
 **Truth Table**:
 | `p` | `q` | `p → q` |
 |:---:|:---:|:---:|
-| F | F | T |
-| F | T | T |
-| T | F | F |
 | T | T | T |
+| T | F | F |
+| F | T | T |
+| F | F | T |
 
 ---
 
@@ -48,3 +47,24 @@ The contrapositive of p -> q, is !q -> !p
 > Converse: If you do well, then you study.  
 > Contrapositive: If you don't do well, then you don't study.  
 
+**Truth Table**:
+| `p` | `q` | `p → q` | `!p` | `!q` | `!q → !p` | `q → p` | `!p -> !q` |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| T | T | T | F | F | T | T | T |
+| T | F | F | F | T | F | T | T |
+| F | T | T | T | F | T | F | F |
+| F | F | T | T | T | T | T | T |
+
+---
+
+### If and only if
+**Definition**: let p and q be propositions. The biconditional is the statement "p if and only if q", denoted p <-> q
+> **Example**: Today is Monday if and only if it's the first day of work.
+
+**Truth Table**:
+| `p` | `q` | `p <-> q` |
+|:---:|:---:|:---:|
+| T | T | T |
+| T | F | F |
+| F | T | F |
+| F | F | T |
