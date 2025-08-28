@@ -36,8 +36,8 @@
 **Truth Table**:
 | `p` | `¬p`|
 |:-:|:-:|
-| T | F |
 | F | T |
+| T | F |
 ---
 
 ### **Conjunction**  
