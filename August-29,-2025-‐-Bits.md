@@ -122,7 +122,9 @@ Convert ordinary English statements into symbolic logic expressions using propos
 ---
 
 ### **Boolean Circuits**  
-Boolean circuits use logic gates to represent logical expressions physically.
+Boolean circuits use logic gates to represent logical expressions physically.  
+  
+![Logic Gates](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/blob/main/Logicgates.png)
 
 > **Example 1**:  
 > Expression: `p ∨ (¬q ∧ ¬r)`  
