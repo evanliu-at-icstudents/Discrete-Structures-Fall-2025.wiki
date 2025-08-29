@@ -146,7 +146,7 @@ Trunk 3: This trunk is empty
 | IT1 | IT2 | IT3 | |
 |:-:|:-:|:-:|:-:|
 | T | T | T | X |
-| T | T | F | The treasure is in trunk 3 |
+| T | T | F | The treasure is in T3 |
 | T | F | T | X |
 | T | F | F | X |
 | F | T | T | X |
