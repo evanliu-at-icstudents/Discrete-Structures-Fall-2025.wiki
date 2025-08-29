@@ -80,7 +80,6 @@ We apply the operation to each corresponding pair of bits.
 ---
 
 ### **Translating English to a logical expression
-
 > **Example**: Today is a sunny day only if it is not raining and it is not snowing.
 > p: Today is a sunny day
 > q: It is raining
@@ -104,4 +103,31 @@ We apply the operation to each corresponding pair of bits.
 (insert picture of this circuit)
 > p or (q and not p)
 (insert picture of this circuit)
+
+---
+
+### Logic Puzzles
+In this puzzle there is a king and a treasure.
+The king has 3 trunks, each containing a message with its proposition and its truth value, but only one containing the treasure.
+In which case are you certain where the treasure is?
+Trunk 1: The treasure is in Trunk 3
+Trunk 2: The treasure is in Trunk 3
+Trunk 3: This trunk is empty
+
+**Truth Table**:
+| IT1 | IT2 | IT3 | |
+|:-:|:-:|:-:|:-:|
+| T | T | T | X |
+| T | T | F | The treasure is in trunk 3 |
+| T | F | T | X |
+| T | F | F | X |
+| F | T | T | X |
+| F | T | F | X |
+| F | F | T | The chance is 50:50 in T1 or T2 |
+| F | F | F | X |
+
+T, T, F is your answer.
+
+**Note**: Because there are 3 independent propositions the number of rows in the Truth Table is 2^3 = 8.
+
 ---
