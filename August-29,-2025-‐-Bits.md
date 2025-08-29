@@ -128,11 +128,13 @@ Boolean circuits use logic gates to represent logical expressions physically.
 
 > **Example 1**:  
 > Expression: `p ∨ (¬q ∧ ¬r)`  
-> (Insert circuit diagram here)
-
+>  
+> ![Circuit 1](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/blob/main/Circuit1.png)
+  
 > **Example 2**:  
 > Expression: `p ∨ (q ∧ ¬p)`  
-> (Insert circuit diagram here)
+>  
+> ![Circuit 2](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/blob/main/Circuit2.png)
 
 ---
 
