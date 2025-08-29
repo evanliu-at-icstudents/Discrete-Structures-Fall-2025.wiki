@@ -122,7 +122,7 @@ Convert ordinary English statements into symbolic logic expressions using propos
 ---
 
 ### **Boolean Circuits**  
-Boolean circuits use logic gates to represent logical expressions symbolically.  
+Boolean circuits use logic gates to represent logical expressions physically.
   
 ![Logic Gates](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/blob/main/Logicgates.png)
 
@@ -139,12 +139,12 @@ Boolean circuits use logic gates to represent logical expressions symbolically.
 ---
 
 ### Logic Puzzles
-In this puzzle there is a king and a treasure.
-The king has 3 trunks, each containing a message with its proposition and its truth value, but only one containing the treasure.
-In which case are you certain where the treasure is?
-Trunk 1: The treasure is in Trunk 3
-Trunk 2: The treasure is in Trunk 3
-Trunk 3: This trunk is empty
+In this puzzle there is a king and a treasure.  
+The king has 3 trunks, each containing a message with its proposition and its truth value, but only one containing the treasure.  
+In which case are you certain where the treasure is?  
+* Trunk 1: The treasure is in Trunk 3  
+* Trunk 2: The treasure is in Trunk 3  
+* Trunk 3: This trunk is empty  
 
 **Truth Table**:
 | IT1 | IT2 | IT3 | |
