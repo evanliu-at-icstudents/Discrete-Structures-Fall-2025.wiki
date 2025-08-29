@@ -13,8 +13,8 @@
 **Definition**: A *bit string* is a sequence of zero or more bits. The **length** of a bit string is the number of bits it contains.
 
 > **Example**:  
-> Bit string: `100110`  
-> Length: `6`
+> * Bit string: `100110`  
+> * Length: `6`
 
 ---
 
@@ -22,9 +22,9 @@
 **Definition**: Each bit in the result is `1` **only if both** corresponding bits are `1`.
 
 > **Example**:  
-> `a = 100110`  
-> `b = 011110`  
-> `a ∧ b = 000110`
+> * `a = 100110`  
+> * `b = 011110`  
+> * `a ∧ b = 000110`
 
 **Evaluation**:  
 | `a` | `b` | `a ∧ b` |
@@ -42,9 +42,9 @@
 **Definition**: Each bit in the result is `1` **if at least one** of the corresponding bits is `1`.
 
 > **Example**:  
-> `a = 100110`  
-> `b = 011110`  
-> `a ∨ b = 111110`
+> * `a = 100110`  
+> * `b = 011110`  
+> * `a ∨ b = 111110`
 
 **Evaluation**:  
 | `a` | `b` | `a ∨ b` |
@@ -62,9 +62,9 @@
 **Definition**: Each bit in the result is `1` **if exactly one** of the corresponding bits is `1`.
 
 > **Example**:  
-> `a = 100110`  
-> `b = 011110`  
-> `a ⊕ b = 111000`
+> * `a = 100110`  
+> * `b = 011110`  
+> * `a ⊕ b = 111000`
 
 **Evaluation**:  
 | `a` | `b` | `a ⊕ b` |
@@ -82,8 +82,8 @@
 **Definition**: Each bit in the result is the **inverse** of the original bit (1 becomes 0, 0 becomes 1).
 
 > **Example**:  
-> `a = 100110`  
-> `¬a = 011001`
+> * `a = 100110`  
+> * `¬a = 011001`
 
 **Evaluation**:  
 | `a` | `¬a` |
