@@ -4,105 +4,133 @@
 
 ### **Bit**  
 **Definition**: A *bit* is a binary digit that can have only one of two values:  
-- `T` (True) ≅ **1**  
-- `F` (False) ≅ **0**
+- `T` (True) is represented by **1**  
+- `F` (False) is represented by **0**
 
 ---
 
 ### **Bit String**  
-**Definition**: A *bit string* is a sequence of zero or more bits.  
-The **length** of a bit string is the number of bits in it.  
+**Definition**: A *bit string* is a sequence of zero or more bits. The **length** of a bit string is the number of bits it contains.
 
 > **Example**:  
-> - Bit string: `100110`  
-> - Length: `6`
+> Bit string: `100110`  
+> Length: `6`
 
 ---
 
-### **Bitwise Operations on Bit Strings**  
-Bitwise operations can be performed on two bit strings of **equal length**.  
-We apply the operation to each corresponding pair of bits.
+### **Bitwise AND** (`a ∧ b`)  
+**Definition**: Each bit in the result is `1` **only if both** corresponding bits are `1`.
 
----
-
-#### **Bitwise AND** (`∧`)  
-**Definition**: Each bit in the result is `1` **only if both** corresponding bits are `1`.  
 > **Example**:  
-> - `a = 100110`  
-> - `b = 011110`  
-> - `a ∧ b = 000110`
+> `a = 100110`  
+> `b = 011110`  
+> `a ∧ b = 000110`
 
-| **a ∧ b** | **0** | **0** | **0** | **1** | **1** | **0** |
-|:--------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| a        |  1    |  0    |  0    |  1    |  1    |  0    |
-| b        |  0    |  1    |  1    |  1    |  1    |  0    |
+**Evaluation**:  
+| `a` | `b` | `a ∧ b` |
+|:--:|:--:|:--------:|
+|  1 |  0 |     0    |
+|  0 |  1 |     0    |
+|  0 |  1 |     0    |
+|  1 |  1 |     1    |
+|  1 |  1 |     1    |
+|  0 |  0 |     0    |
 
 ---
 
-#### **Bitwise OR** (`∨`)  
-**Definition**: Each bit in the result is `1` **if at least one** of the corresponding bits is `1`.  
+### **Bitwise OR** (`a ∨ b`)  
+**Definition**: Each bit in the result is `1` **if at least one** of the corresponding bits is `1`.
+
 > **Example**:  
-> - `a = 100110`  
-> - `b = 011110`  
-> - `a ∨ b = 111110`
+> `a = 100110`  
+> `b = 011110`  
+> `a ∨ b = 111110`
 
-| **a ∨ b** | **1** | **1** | **1** | **1** | **1** | **0** |
-|:--------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| a        |  1    |  0    |  0    |  1    |  1    |  0    |
-| b        |  0    |  1    |  1    |  1    |  1    |  0    |
+**Evaluation**:  
+| `a` | `b` | `a ∨ b` |
+|:--:|:--:|:--------:|
+|  1 |  0 |     1    |
+|  0 |  1 |     1    |
+|  0 |  1 |     1    |
+|  1 |  1 |     1    |
+|  1 |  1 |     1    |
+|  0 |  0 |     0    |
 
 ---
 
-#### **Bitwise XOR** (`⊕`)  
-**Definition**: Each bit in the result is `1` **if exactly one** of the corresponding bits is `1`.  
+### **Bitwise XOR** (`a ⊕ b`)  
+**Definition**: Each bit in the result is `1` **if exactly one** of the corresponding bits is `1`.
+
 > **Example**:  
-> - `a = 100110`  
-> - `b = 011110`  
-> - `a ⊕ b = 111000`
+> `a = 100110`  
+> `b = 011110`  
+> `a ⊕ b = 111000`
 
-| **a ⊕ b** | **1** | **1** | **1** | **0** | **0** | **0** |
-|:--------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| a        |  1    |  0    |  0    |  1    |  1    |  0    |
-| b        |  0    |  1    |  1    |  1    |  1    |  0    |
+**Evaluation**:  
+| `a` | `b` | `a ⊕ b` |
+|:--:|:--:|:--------:|
+|  1 |  0 |     1    |
+|  0 |  1 |     1    |
+|  0 |  1 |     1    |
+|  1 |  1 |     0    |
+|  1 |  1 |     0    |
+|  0 |  0 |     0    |
 
 ---
 
-#### **Bitwise NOT** (`¬`)  
-**Definition**: The result is the **inverse** of each bit.  
+### **Bitwise NOT** (`¬a`)  
+**Definition**: Each bit in the result is the **inverse** of the original bit (1 becomes 0, 0 becomes 1).
+
 > **Example**:  
-> - `a = 100110`  
-> - `¬a = 011001`
+> `a = 100110`  
+> `¬a = 011001`
 
-| **¬a** | **0** | **1** | **1** | **0** | **0** | **1** |
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| a     |  1    |  0    |  0    |  1    |  1    |  0    |
-
----
-
-### **Translating English to a logical expression
-> **Example**: Today is a sunny day only if it is not raining and it is not snowing.
-> p: Today is a sunny day
-> q: It is raining
-> r: It is snowing
-> p -> (not q and not r)
-
->**Example**: The dog can bark or the cat can't fly.
-> p: The dog can bark.
-> q: The cat can fly:
-> p or not q
-
-**Note**: In english, if you were to say 'x, only if y' or 'if x, then y, then x -> y. However if you were to say 'x, if y', then y -> x.
+**Evaluation**:  
+| `a` | `¬a` |
+|:--:|:----:|
+|  1 |   0  |
+|  0 |   1  |
+|  0 |   1  |
+|  1 |   0  |
+|  1 |   0  |
+|  0 |   1  |
 
 ---
 
-### Boolean Circuits
-(insert pictures of logic gates)
+### **Translating English to Logical Expressions**  
+Convert ordinary English statements into symbolic logic expressions using propositional variables.
 
-> **Examples**: 
-> p or (not q and not r)
-(insert picture of this circuit)
-> p or (q and not p)
-(insert picture of this circuit)
+> **Example 1**:  
+> "Today is a sunny day only if it is not raining and it is not snowing."  
+> Let:  
+> `p`: Today is a sunny day  
+> `q`: It is raining  
+> `r`: It is snowing  
+> Translation: `p ⇒ (¬q ∧ ¬r)`
+
+> **Example 2**:  
+> "The dog can bark or the cat can't fly."  
+> Let:  
+> `p`: The dog can bark  
+> `q`: The cat can fly  
+> Translation: `p ∨ ¬q`
+
+**Note**:  
+- "`x` only if `y`" translates to: `x ⇒ y`  
+- "`x` if `y`" translates to: `y ⇒ x`
+
+---
+
+### **Boolean Circuits**  
+Boolean circuits use logic gates to represent logical expressions physically.
+
+> **Example 1**:  
+> Expression: `p ∨ (¬q ∧ ¬r)`  
+> (Insert circuit diagram here)
+
+> **Example 2**:  
+> Expression: `p ∨ (q ∧ ¬p)`  
+> (Insert circuit diagram here)
 
 ---
 
