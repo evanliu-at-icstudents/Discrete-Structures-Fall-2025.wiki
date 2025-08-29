@@ -140,8 +140,7 @@ Boolean circuits use logic gates to represent logical expressions physically.
 
 ### Logic Puzzles
 In this puzzle there is a king and a treasure.  
-The king has 3 trunks, each containing a message with its proposition and its truth value, but only one containing the treasure.  
-In which case are you certain where the treasure is?  
+The king has 3 trunks, each containing a message with its proposition and its truth value, but only one containing the treasure. In which case are you certain where the treasure is?  
 * Trunk 1: The treasure is in Trunk 3  
 * Trunk 2: The treasure is in Trunk 3  
 * Trunk 3: This trunk is empty  
