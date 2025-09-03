@@ -85,14 +85,16 @@ It's a tautology, so `¬(p ∨ q)` ≡ `¬p ∧ ¬q`.
 | **Step** | **Reason** |
 |:--------:|:-----------|
 | `(¬p ∧ (p ∨ q)) → q` | Given |
-| `((¬p ∧ p) ∨ (¬p ∧ q)) → q` | Distributive Law |
-| `(F ∨ (¬p ∧ q)) → q` | Contradiction |
-| `(¬p ∧ q) → q` | Identity |
-| `¬p → (q → q)` | Conditional rewrite |
-| `¬p → T` | q → q is always true |
-| `T` | A tautology |
+| `((¬p ∧ p) ∨ (¬p ∧ q)) → q` | Distributive Laws |
+| `(F ∨ (¬p ∧ q)) → q` | Negation Laws |
+| `(¬p ∧ q) → q` | Identity Laws |
+| `¬(¬p ∧ q) ∨ q` | Implication Law |
+| `(p ∨ ¬q) ∨ q` | De Morgan's Laws |
+| `(p ∨ (¬q ∨ q)` | Associative Laws |
+| `(p ∨ T)` | Negation Laws |
+| `T` | Domination Laws |
 
-Therefore, the expression is a tautology.
+`(¬p ∧ (p ∨ q)) ≡ T` therefore, the expression is a tautology.
 
 ---
 
