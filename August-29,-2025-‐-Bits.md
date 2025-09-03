@@ -160,5 +160,5 @@ The king has 3 trunks, each containing a message with its proposition and its tr
 T, T, F is your answer.
 
 **Note**: Because there are 3 independent propositions, the number of rows in the Truth Table is 2^3 = 8.  
-**Another Note**: Look at the different puzzles and remember there solutions in the textbook.
+**Another Note**: Look at the different puzzles and remember their solutions in the textbook.
 ---
