@@ -105,6 +105,6 @@ It's a tautology, so `¬(p ∨ q)` ≡ `¬p ∧ ¬q`.
 | `(p ∨ T)` | Negation Laws |
 | `T` | Domination Laws |
 
-`(¬p ∧ (p ∨ q)) ≡ T` therefore, the expression is a tautology.
+`(¬p ∧ (p ∨ q)) → q ≡ T` therefore, the expression is a tautology.
 
 ---
