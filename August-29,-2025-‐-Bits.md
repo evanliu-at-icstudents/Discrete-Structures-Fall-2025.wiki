@@ -161,4 +161,5 @@ T, T, F is your answer.
 
 **Note**: Because there are 3 independent propositions, the number of rows in the Truth Table is 2^3 = 8.  
 **Another Note**: Look at the different puzzles and remember their solutions in the textbook.
+
 ---
