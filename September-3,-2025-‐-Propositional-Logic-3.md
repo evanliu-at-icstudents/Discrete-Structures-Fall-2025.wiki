@@ -106,3 +106,5 @@ It's a tautology, so `¬(p ∨ q)` ≡ `¬p ∧ ¬q`.
 | `T` | Domination Laws |
 
 `(¬p ∧ (p ∨ q)) ≡ T` therefore, the expression is a tautology.
+
+---
