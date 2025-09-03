@@ -1,5 +1,5 @@
 # Wednesday, September 3, 2025  
-## Propositions 3  
+## Propositional Logic 3
 ---
 
 ### **Compound Propositions**  
