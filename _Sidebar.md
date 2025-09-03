@@ -11,8 +11,8 @@ Lecture Notes
 ---
 
 **Week 2**
-> M:  
-> W:  
+> M: No Lecture  
+> W: [September 3, 2025 - Prop. Logic 3](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/wiki/September-3,-2025-%E2%80%90-Propositional-Logic-3)
 > F:  
 
 ---
