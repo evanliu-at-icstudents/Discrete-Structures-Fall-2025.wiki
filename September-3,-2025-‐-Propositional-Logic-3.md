@@ -91,7 +91,7 @@ It's a tautology, so `¬(p ∨ q)` ≡ `¬p ∧ ¬q`.
 
 ### **Example**  
 
-> **Example**: Show that `(¬p ∧ (p ∨ q)) → q` is a tautology using logical equivalences.
+> **Prompt**: Show that `(¬p ∧ (p ∨ q)) → q` is a tautology using logical equivalences.
 
 | **Step** | **Reason** |
 |:--------:|:-----------|
