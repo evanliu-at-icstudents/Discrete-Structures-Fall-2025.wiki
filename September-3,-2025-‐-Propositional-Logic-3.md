@@ -55,6 +55,17 @@ It's a tautology, so `¬(p ∨ q)` ≡ `¬p ∧ ¬q`.
 
 ---
 
+### **Negation of Implications**  
+**Key Forms**:
+- `¬(p → q)` ≡ `p ∧ ¬q`  
+  > *If today is Monday, then it rains.*  
+  > *Today is Monday, and it doesn't rain.* ← Negation of implication
+
+- `¬(p ↔ q)` ≡ `p ↔ ¬q`  
+  > Useful for flipping truth values while keeping equivalence patterns.
+
+---
+
 ### **Logical Equivalences (Summary Table)**
 
 | **Equivalence** | **Name** |
@@ -95,16 +106,3 @@ It's a tautology, so `¬(p ∨ q)` ≡ `¬p ∧ ¬q`.
 | `T` | Domination Laws |
 
 `(¬p ∧ (p ∨ q)) ≡ T` therefore, the expression is a tautology.
-
----
-
-### **Negation of Implications**  
-**Key Forms**:
-- `¬(p → q)` ≡ `p ∧ ¬q`  
-  > *If today is Monday, then it rains.*  
-  > *Today is Monday, and it doesn't rain.* ← Negation of implication
-
-- `¬(p ↔ q)` ≡ `p ↔ ¬q`  
-  > Useful for flipping truth values while keeping equivalence patterns.
-
----
