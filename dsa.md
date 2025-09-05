@@ -1,126 +1,126 @@
-# Arrays and Collections
-
-*In this lesson we will go over arrays and important collections including ArrayLists, Stacks, and Queues.*
-
----
-
-### Elements
-**Definition**: An element is the value stored at a particular position within an _array_.  
-> **Example**: Suppose an array of integers: [5,3,2,6], The 2nd element (index 1) in the array is 3.
+# Quantifiers and Propositional Functions  
+*Friday, September 5, 2025*
 
 ---
 
-### Arrays
-**Definition**: An array is a fixed-size, ordered collection of _elements_ of the same type stored in contiguous memory locations.
+## Propositional Functions  
 
-> **Example**
-> ```java
-> int[] scores = {95, 87, 74, 100};
-> System.out.println(scores[2]); // prints 74
-> scores[2] = 80; // update the third element
-> System.out.println(scores[2]); // prints 80
-> System.out.println(scores.length); // prints 4
-> ```
+- A **propositional function** is a statement involving one or more **variables**.  
+- It is **not** inherently true or false until the variables are given specific values.  
+- It consists of:
+  - A **variable** (e.g., $y$)  
+  - A **predicate** (e.g., $y \leq 3$)
 
-**Key Characteristics**:
-- **Fixed Size**: Once created, the length of an array cannot be changed.
-- **Indexed Access**: Elements are accessed using a zero-based index (Indices start at 0).
-- **Homogeneous Data**: All elements must be of the same data type.
-- **Direct Lookup**: Java can access any element immediately using its index.
+> **Example**: 
+> - $y \leq 3$: Not a proposition on its own.  
+> - Create propositional function: $p(y): y \leq 3$  
+> - Then:  
+>   - $p(2)$ → True  
+>   - $p(-10)$ → True  
+>   - $p(93)$ → False  
 
-> [!WARNING]  
-> Accessing an index outside the valid range (`0` to `array.length - 1`) will cause a  
-> `ArrayIndexOutOfBoundsException`.  
->
-> **Example**:
-> ```java
-> int[] numbers = {1, 2, 3};
-> System.out.println(numbers[3]); // ERROR: valid indices are 0,1,2
-> ```
+> **Note**  
+> Not all expressions with variables are propositional functions.  
+> Example: $f(x) = x^2$ is **not** a propositional function.
 
 ---
 
-### Collections
-> [!NOTE]  
-> Collections in Java are dynamic data structures that can grow or shrink in size, unlike arrays which have a fixed length. They are part of the **Java Collections Framework (JCF)**, which provides a set of interfaces and classes for storing and manipulating groups of objects. However, even though most of these are beyond the scope of this lesson, learning them is encouraged.
+## Program Logic (Pre/Post Conditions)  
 
-**Main Interfaces in JCF**:
-- **List**: Ordered, allows duplicates (e.g., `ArrayList`, `LinkedList`).
-- **Set**: Unordered, unique elements only (e.g., `HashSet`, `TreeSet`).
-- **Queue**: Ordered for processing, typically FIFO (e.g., `LinkedList`, `PriorityQueue`, `ArrayDeque`).
-- **Map**: Key-value pairs (e.g., `HashMap`, `TreeMap`, `LinkedHashMap`).
-
-**Diagram Placeholder:** *(Java Collections Framework hierarchy diagram)*
-
----
-
-### ArrayList
-
-```java
-import java.util.ArrayList;
-
-ArrayList<String> names = new ArrayList<>();
-names.add("Alice");
-names.add("Bob");
-names.add("Charlie");
-
-System.out.println(names.get(1)); // prints Bob
-names.remove("Alice"); // removes Alice
-System.out.println(names); // prints [Bob, Charlie]
-```
-
-**Diagram Placeholder:** *(ArrayList growth/resizing visualization)*
+> ### Example 1  
+> **Precondition**: $i = 1$  
+> ```text
+> for i = 1 to 5
+>     print i
+> ```  
+> **Postcondition**: $i = 6$
+  
+> ### Example 2  
+> **Precondition**: $i = 1$  
+> ```text
+> while i < 5
+>     print i
+>     i++
+> ```  
+> **Postcondition**: $i \geq 5$
 
 ---
 
-### Stack
-> [!TIP]  
-> A `Stack` follows the **LIFO (Last In, First Out)** rule. Think of a stack of plates; the last plate placed is the first one taken off.
+## Quantifiers  
 
-```java
-import java.util.Stack;
+### Universal Quantifier  
 
-Stack<Integer> stack = new Stack<>();
-stack.push(10);
-stack.push(20);
-stack.push(30);
+- Denoted: $\forall x\, P(x)$  
+- Meaning: $P(x)$ is true for **all** values of $x$ in the domain.
 
-System.out.println(stack.pop()); // prints 30
-System.out.println(stack.peek()); // prints 20
-```
+### Existential Quantifier  
 
-**Diagram Placeholder:** *(Stack visual with push/pop arrows)*
+- Denoted: $\exists x\, P(x)$  
+- Meaning: There exists **at least one** $x$ in the domain such that $P(x)$ is true.  
 
----
+- "Such that" is abbreviated: **s.t.**
 
-### Queue
-> [!TIP]  
-> A `Queue` follows the **FIFO (First In, First Out)** rule. Think of a line at the grocery store; the first person in line is the first one served.
-
-```java
-import java.util.LinkedList;
-import java.util.Queue;
-
-Queue<String> queue = new LinkedList<>();
-queue.add("first");
-queue.add("second");
-queue.add("third");
-
-System.out.println(queue.poll()); // prints "first"
-System.out.println(queue.peek()); // prints "second"
-```
-
-**Common Implementations**:
-- `LinkedList` → general-purpose, doubly linked.
-- `ArrayDeque` → efficient double-ended queue.
-- `PriorityQueue` → orders elements by priority instead of insertion order.
-
-**Diagram Placeholder:** *(Queue visualization with arrows for enqueue/dequeue)*
+> **Example**  
+> Domain: Students in CS 2210  
+> Predicate: $p(x) = \text{"}x \text{ did quiz 1"}$  
+> - $p(\text{John})$ → John did quiz 1  
+> - $\exists x\, p(x)$ → At least one student did quiz 1 → **True**  
+> - $\forall x\, p(x)$ → All students did quiz 1 → **False** if not everyone raised their hand  
 
 ---
 
-> [!SUMMARY]  
-> - Use **ArrayList** for lists that need to resize automatically.  
-> - Use **Stack** when you need LIFO behavior.  
-> - Use **Queue** when you need FIFO behavior.  
-> - Arrays are still useful when working with a fixed number of elements.
+## Negating Quantifiers  
+
+- $\neg \exists x\, P(x) \equiv \forall x\, \neg P(x)$  
+- $\neg \forall x\, P(x) \equiv \exists x\, \neg P(x)$
+
+> **Example**  
+> Statement: Everyone in CS 2210 took Calc 1  
+> - $p(x) = \text{"}x \text{ took Calc 1"}$  
+> - Domain: Students in CS 2210  
+> - $\forall x\, p(x)$  
+> - $\neg \forall x\, p(x)$ → Not everyone took Calc 1  
+> - $\exists x\, \neg p(x)$ → There exists a student who **did not** take Calc 1  
+> These two are logically equivalent.
+
+---
+
+## Precedence of Quantifiers  
+
+- Quantifiers ($\forall$, $\exists$) have **higher precedence** than logical connectives ($\wedge$, $\vee$, $\to$, etc.)  
+
+> **Note**  
+> $\forall x\, (p(x)) \wedge q(x) \equiv (\forall x\, p(x)) \wedge q(x)$  
+> **Not** equivalent to $\forall x\, (p(x) \wedge q(x))$
+
+---
+
+## De Morgan’s Laws for Quantifiers  
+
+| Expression                  | Equivalent Form                |
+|----------------------------|-------------------------------|
+| $\neg \exists x\, P(x)$    | $\forall x\, \neg P(x)$        |
+| $\neg \forall x\, P(x)$    | $\exists x\, \neg P(x)$        |
+
+---
+
+## Implication and Quantifier Negation  
+
+> **Example**  
+> $\neg \forall x\, (P(x) \to Q(x))$  
+> $\equiv \exists x\, \neg (P(x) \to Q(x))$  
+> $\equiv \exists x\, (P(x) \wedge \neg Q(x))$
+
+---
+
+## Nested Quantifiers  
+
+- **Nested quantifiers** describe propositions involving multiple variables.
+
+> **Example**  
+> $\forall x \forall y\, ((x + y)^2 = x^2 + 2xy + y^2)$  
+> - Proposition: Always true for all real $x$ and $y$  
+
+> **Example**  
+> $\forall x \exists y\, (x + y = 8)$  
+> - For any $x$, there exists a $y$ such that $x + y = 8$ → **True**
