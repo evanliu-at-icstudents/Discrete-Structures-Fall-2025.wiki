@@ -13,6 +13,6 @@ Lecture Notes
 **Week 2**
 > M: No Lecture  
 > W: [September 3, 2025 - Prop. Logic 3](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/wiki/September-3,-2025-%E2%80%90-Propositional-Logic-3)  
-> F:  
+> F: [September 5, 2025 - Quantifiers](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/wiki/September-5,-2025-%E2%80%90-Quantifiers-and-Propositional-Functions)
 
 ---
