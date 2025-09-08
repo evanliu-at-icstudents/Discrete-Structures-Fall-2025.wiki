@@ -16,3 +16,10 @@ Lecture Notes
 > F: [September 5, 2025 - Quantifiers](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/wiki/September-5,-2025-%E2%80%90-Quantifiers-and-Propositional-Functions)
 
 ---
+
+**Week 3**
+> M: [September 8, 2025 - Rules of Infer.](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/wiki/September-8,-2025-%E2%80%90-Rules-of-Inference)  
+> W:  
+> F:  
+
+---
