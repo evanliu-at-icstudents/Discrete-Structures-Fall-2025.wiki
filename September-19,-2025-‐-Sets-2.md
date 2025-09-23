@@ -98,3 +98,13 @@ Let A and B be sets:
   - A \ B = {b, c}  
 
 ---
+
+## Summary
+- Empty Set
+- Cardinality
+- Power Set
+- Ordered Pairs
+- Cartesian Product
+- Set Operations 
+
+---
