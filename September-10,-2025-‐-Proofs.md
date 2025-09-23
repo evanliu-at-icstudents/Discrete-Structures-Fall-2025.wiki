@@ -148,3 +148,10 @@ Thus, k ∈ ℤ must be stated in a proof.
 2k − 1 being odd requires proof; we only know 2k + 1 is odd by definition.
 
 ---
+
+### Summary
+- Valid Arguments
+- Proofs
+- Direct Proof
+
+---
