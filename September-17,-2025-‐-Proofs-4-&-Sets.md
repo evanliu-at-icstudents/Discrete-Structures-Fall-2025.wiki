@@ -116,3 +116,10 @@
   - A ⊂ B  
 
 ---
+
+### Summary
+- Proof by Cases
+- Existential and Uniqueness Proofs
+- Intro to Sets
+
+---
