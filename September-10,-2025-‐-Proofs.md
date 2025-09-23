@@ -1,4 +1,4 @@
-# Valid Arguments, Proofs, and Direct Proofs  
+# Proofs
 *Wednesday, September 10, 2025*
 
 ---
