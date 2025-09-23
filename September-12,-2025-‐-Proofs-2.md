@@ -99,3 +99,9 @@ Therefore, √2 cannot be rational.
 
 ---
 
+### Summary
+- Contrapositive Proof
+- Rational Numbers
+- Proof by Contradiction
+
+--
