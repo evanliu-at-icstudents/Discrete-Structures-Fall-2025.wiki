@@ -96,3 +96,12 @@
 All cases verified ⇒ statement is true
 
 ---
+
+### Summary
+- Contrapositive
+- Counterexamples
+- Bad Proofs
+- IFF
+- Exhaustive Proofs
+
+---
