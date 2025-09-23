@@ -6,7 +6,7 @@
 ## Empty Set  
 
 - **Definition:**  
-  The empty set, denoted \(\emptyset\), is a set that contains **no elements**.  
+  The empty set, denoted \emptyset\, is a set that contains **no elements**.  
 
 - **Notes:**  
   - \(\emptyset \subseteq S\) and \(S \subseteq S\) hold for any set \(S\).  
