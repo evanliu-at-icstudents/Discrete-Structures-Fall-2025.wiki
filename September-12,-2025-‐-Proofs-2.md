@@ -104,4 +104,4 @@ Therefore, √2 cannot be rational.
 - Rational Numbers
 - Proof by Contradiction
 
---
+---
