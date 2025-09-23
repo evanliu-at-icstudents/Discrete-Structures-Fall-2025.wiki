@@ -24,14 +24,14 @@ Lecture Notes
 
 ---
 
-**Week 3**
+**Week 4**
 > M: [Sep15/2025 - Proofs 3](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/wiki/September-15,-2025-%E2%80%90-Proofs-3)  
 > W: [Sep17/2025 - Proofs 4 & Sets](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/wiki/September-17,-2025-%E2%80%90-Proofs-4-&-Sets)  
 > F:  [Sep19/2025 - Sets 2](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/wiki/September-19,-2025-%E2%80%90-Sets-2)  
 
 ---
 
-**Week 4**
+**Week 5**
 > M: [Sep22/2025 - Sets 3](https://github.com/evanliu-at-icstudents/Discrete-Structures-Fall-2025/wiki/September-22,-2025-%E2%80%90-Sets-3)  
 > W:  
 > F:  
