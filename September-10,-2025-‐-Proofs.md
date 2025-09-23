@@ -143,8 +143,8 @@ Thus, k ∈ ℤ must be stated in a proof.
 - Use definitions (even, odd, etc.)  
 - Explicitly state k ∈ ℤ  
 
----
-
 ### Remark  
 
 2k − 1 being odd requires proof; we only know 2k + 1 is odd by definition.
+
+---
