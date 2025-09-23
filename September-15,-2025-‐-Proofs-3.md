@@ -94,3 +94,5 @@
 - Case n = 4: 4² + 1 = 17 ≥ 2⁴ → True  
 
 All cases verified ⇒ statement is true
+
+---
